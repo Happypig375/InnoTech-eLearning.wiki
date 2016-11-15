@@ -1,1 +1,1 @@
-<script src="https://gist-it.appspot.com/github/Happypig375/InnoTech-eLearning/blob/Development/InnoTecheLearning/InnoTecheLearning/InnoTecheLearning/Change.log"></script>
+<script src="https://gist-it.appspot.com/github/Happypig375/InnoTech-eLearning/raw/Development/InnoTecheLearning/InnoTecheLearning/InnoTecheLearning/Change.log"></script>
