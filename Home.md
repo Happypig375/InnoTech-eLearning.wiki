@@ -4,7 +4,7 @@ This app is developed by the **Innovative Technology Society of [CSWCSS](http://
 
 The app currently supports:
 - iOS (not compiled)
-- Android ([0.10.0a65](../raw/Development/InnoTecheLearning/Versions/0.10.0a65.apk))
+- Android ([0.10.0a84](../raw/Development/InnoTecheLearning/Versions/0.10.0a84.apk))
 - Windows 8.1 (not compiled)
 - Windows Phone 8.1 (not compiled)
 - Universal Windows Platform 10 ([compiled but untested](../raw/Development/InnoTecheLearning/Output/UWP/InnoTecheLearning%20App.exe))
